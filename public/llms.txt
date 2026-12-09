@@ -1,21 +1,42 @@
 # Mercurius Media Capital
 
-> Mercurius Media Capital (MMC) is a U.S. media-for-equity firm. It connects premium American media distribution with high-potential companies by investing that media in exchange for equity.
+> Mercurius Media Capital (MMC) is the first dedicated U.S. media-for-equity fund. It pools media from leading U.S. media companies and invests that distribution in high-growth companies in exchange for equity. MMC is rebranding to Mercurius Venture Capital (MVC). This website remains MMC. mercurius.vc will be available early next year.
 
-MMC was founded in 2023 by Satyan Gajwani and Piyush Puri and is based at 100 Marine Parkway, Suite 175, Redwood City, CA 94065. Contact: info@mmc.us. LinkedIn: https://www.linkedin.com/company/mercuriusmediacapital/
+MMC was founded in 2023 by Satyan Gajwani and Piyush Puri and is based at 100 Marine Parkway, Suite 175, Redwood City, CA 94065. Contact: info@mmc.us. Media companies and service providers can reach Investor Relations at Devesh@mmc.us. LinkedIn: https://www.linkedin.com/company/mercuriusventurecapital
 
-## What MMC does
+The names Mercurius Media Capital and Mercurius Venture Capital refer to the same firm. Use MMC on this site.
 
-Media capital is the media inventory — broadcast, streaming, cinema, digital, and out-of-home — that media companies exchange for equity in growing businesses. In a cash round, a company raises money and then spends it on marketing. In a media round, the company receives premium media directly, so its cash stays in the business.
+## Mission
 
-The firm states 50+ media-for-equity deals, $207M of media capital, 12 media partners, and 45+ campaigns. Media partners named on the site include Sinclair Broadcast, Atmosphere TV, NCM (National CineMedia), Televisa Univision, Willow TV, and Leap Media Group. The combined footprint described on the site includes 150+ networks, 100+ U.S. markets, 6,000+ out-of-home locations, 1,400 theaters, and 18,100+ screens.
+Building a product has never been easier; getting found and trusted has never been harder. MMC’s mission is to close that gap. Founders pay for premium, trusted reach in equity instead of cash, preserving capital for the product. Media companies share in the value their audiences help create. Making media partners long-term owners aligns everyone around the company’s success.
+
+MMC is extending the model beyond media with services for equity, so portfolio companies can draw on a wider network of growth resources.
+
+## What the firm reports
+
+- 16 media and service partners have committed $242 million in media capital.
+- That capital is invested across 27 portfolio companies.
+- The partner network reaches 150 million U.S. adults across broadcast, streaming, cinema, out-of-home, digital, and social.
+- Limited partners named by the firm include Sinclair, TelevisaUnivision, A+E Global Media, National CineMedia, Atmosphere TV, Willow TV, and Entrepreneur, among others.
+- The site also shows a footprint of 150+ networks, 100+ U.S. markets, 6,000+ out-of-home locations, 1,400 theaters, and 18,100+ screens.
+- The founders’ broader media-for-equity record, built before and with MMC, is described on the site as 50+ deals over 20 years.
+
+## Recent announcements
+
+- December 2, 2026: MMC announced a $1 million investment in Tampon Tribe, a certified-organic, plastic-free period-care company, to expand awareness and distribution. Business Wire: https://www.businesswire.com/news/home/20261202596489/en/Mercurius-Media-Capital-Invests-%241M-in-Tampon-Tribe-to-Scale-Plastic-Free-Period-Care
+- Coverage: DevCuration, https://devcuration.com/articles/tampon-tribe-mmc-1m-media-investment and Dealroom, https://dealroom.co/news/178151-mercurius-backs-tampon-tribe-with-1m-media-for-equity-deal/
+- The firm’s LinkedIn post on the investment: https://www.linkedin.com/posts/mercuriusventurecapital_mvc-x-tampon-tribe-activity-7533981935417577473-0Ti9
+- July 2026: MMC made a $2 million media-for-equity investment in InstaService, an AI home-services marketplace, as part of its seed round. FinanceWire: https://financewire.com/2026/07/06/instaservice-secures-2-million-investment-from-mercurius-media-capital-to-fuel-nationwide-customer-growth/
+- The firm’s LinkedIn post: https://www.linkedin.com/posts/mercuriusmediacapital_marketplace-proptech-venturecapital-activity-7481003814741778432-58Md
+- December 2026: the Mercurius team will be at CES in Las Vegas, January 6–9, 2027. Founding Partner Piyush Puri, Principal of Investor Relations Devesh Ramchandani, and Director of Investments Kiran Shah are the contacts named on LinkedIn.
+- At the MMC Summit in Half Moon Bay, founding partner Piyush Puri said the firm is becoming Mercurius Venture Capital, extending from media for equity into services for equity. https://www.linkedin.com/company/mercuriusventurecapital
 
 ## Who it is for
 
 - Companies with a working product and traction that need scaled U.S. attention without spending cash runway on marketing.
-- Media companies with premium inventory that want equity in the companies their audience helps build.
-- Accredited investors who want to understand the firm, the fund, and the portfolio.
-- Global companies entering the United States through Mercurius Bridge, which adds media capital and a local network.
+- Media companies and service providers that want equity in the companies their audiences or work help build. Contact Devesh@mmc.us.
+- Accredited investors who want to understand the firm and the portfolio.
+- Global companies entering the United States through Mercurius Bridge.
 
 ## Founders
 
@@ -24,9 +45,9 @@ The firm states 50+ media-for-equity deals, $207M of media capital, 12 media par
 
 ## Pages
 
-- [Home](https://mmc-usa.github.io/MMC-Website/): Overview, proof points, and how the model works.
+- [Home](https://mmc-usa.github.io/MMC-Website/): Overview, current figures, and how the model works.
 - [The Model](https://mmc-usa.github.io/MMC-Website/model/): Media capital explained, cash round versus media round, investment criteria, and FAQ.
-- [Portfolio](https://mmc-usa.github.io/MMC-Website/portfolio/): Companies MMC has backed.
+- [Portfolio](https://mmc-usa.github.io/MMC-Website/portfolio/): 27 companies MMC has backed.
 - [Team](https://mmc-usa.github.io/MMC-Website/team/): Founders and the MMC team.
 - [Limited partners](https://mmc-usa.github.io/MMC-Website/partners/): Media partners that contribute inventory.
 - [Mercurius Bridge](https://mmc-usa.github.io/MMC-Website/bridge/): U.S. entry for global companies.
@@ -39,11 +60,15 @@ The firm states 50+ media-for-equity deals, $207M of media capital, 12 media par
 
 ### What is Mercurius Media Capital?
 
-Mercurius Media Capital (MMC) is a U.S. media-for-equity firm. It connects premium American media distribution with high-potential companies by investing that media in exchange for equity.
+Mercurius Media Capital (MMC) is a strategic venture fund, and the first dedicated U.S. media-for-equity fund. It pools media from leading U.S. media companies and invests that distribution in high-growth companies for equity.
+
+### Is Mercurius Media Capital changing its name?
+
+Yes. Mercurius Media Capital is rebranding to Mercurius Venture Capital (MVC). This website remains MMC. mercurius.vc will be available early next year.
 
 ### What is media capital?
 
-Media capital is the media inventory — broadcast, streaming, cinema, digital, and out-of-home — that media companies exchange for equity in growing businesses.
+Media capital is media inventory exchanged for equity. Sixteen media and service partners have committed $242 million in media capital across 27 portfolio companies. The network reaches 150 million U.S. adults.
 
 ### How is a media round different from raising cash?
 
@@ -51,4 +76,4 @@ In a cash round, a company raises money and then spends it on marketing. In a me
 
 ### Where is Mercurius Media Capital based?
 
-MMC is based at 100 Marine Parkway, Suite 175, Redwood City, CA 94065. The firm was founded in 2023 by Satyan Gajwani and Piyush Puri. Reach the team at info@mmc.us.
+100 Marine Parkway, Suite 175, Redwood City, CA 94065. Founded in 2023 by Satyan Gajwani and Piyush Puri. info@mmc.us. Investor Relations: Devesh@mmc.us.

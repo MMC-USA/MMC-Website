@@ -42,7 +42,10 @@ export function Header() {
         solid ? "border-b border-plum/10 bg-cream/90 backdrop-blur-md" : "border-b border-transparent bg-transparent"
       }`}
     >
-      <div className="shell flex h-20 items-center justify-between gap-8">
+      <p className="bg-plum px-4 py-2 text-center text-[13px] leading-snug text-cream">
+        Mercurius Media Capital is becoming Mercurius Venture Capital. <span className="text-gold">mercurius.vc</span> arrives early next year.
+      </p>
+      <div className="shell flex h-16 items-center justify-between gap-8 md:h-20">
         <Link href="/" className="relative z-10 shrink-0" aria-label="Mercurius Media Capital, home">
           <Img src={solid ? site.logo : site.logoLight} alt="" className="h-9 w-auto md:h-10" />
         </Link>

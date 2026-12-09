@@ -16,6 +16,10 @@ export const metadata: Metadata = pageMeta({
 
 const faqs = [
   {
+    q: "Is Mercurius Media Capital changing its name?",
+    a: ["Yes. Mercurius Media Capital is rebranding to Mercurius Venture Capital. This website remains MMC. mercurius.vc will be available early next year."],
+  },
+  {
     q: "What is media capital?",
     a: ["We term the media inventory exchanged for equity between media companies and startups “media capital.”"],
   },

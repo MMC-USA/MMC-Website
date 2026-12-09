@@ -75,7 +75,7 @@ export default function ContactPage() {
               <dt className="eyebrow text-cream/45">Follow</dt>
               <dd className="mt-3">
                 <a
-                  href="https://www.linkedin.com/company/mercuriusmediacapital/"
+                  href="https://www.linkedin.com/company/mercuriusventurecapital"
                   target="_blank"
                   rel="noreferrer"
                   className="inline-flex items-center gap-3 text-cream/80 hover:text-gold"

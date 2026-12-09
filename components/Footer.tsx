@@ -72,7 +72,7 @@ export function Footer() {
             info@mmc.us
           </a>
           <a
-            href="https://www.linkedin.com/company/mercuriusmediacapital/"
+            href="https://www.linkedin.com/company/mercuriusventurecapital"
             target="_blank"
             rel="noreferrer"
             className="mt-6 inline-flex h-10 w-10 items-center justify-center border border-cream/20 text-cream/80 transition-colors hover:border-gold hover:text-gold"

@@ -9,7 +9,7 @@ import { breadcrumbSchema, pageMeta } from "@/lib/seo";
 
 export const metadata: Metadata = pageMeta({
   title: "Limited Partners",
-  description: "Media partners that contribute inventory to Mercurius Media Capital, including Sinclair, Atmosphere TV, NCM, Televisa Univision, Willow TV, and Leap Media Group.",
+  description: "Media and service partners behind Mercurius Media Capital, including Sinclair, TelevisaUnivision, A+E Global Media, National CineMedia, Atmosphere TV, Willow TV, and Entrepreneur.",
   path: "/partners/",
 });
 

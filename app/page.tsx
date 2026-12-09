@@ -23,8 +23,8 @@ const slides = [
 
 const proof = [
   { value: "50+", label: "Media-for-equity deals" },
-  { value: "$207M", label: "Media capital" },
-  { value: "12", label: "Media partners" },
+  { value: "$242M", label: "Media capital" },
+  { value: "16", label: "Media and service partners" },
   { value: "45+", label: "Campaigns since inception" },
   { value: "20", label: "Year track record" },
 ];

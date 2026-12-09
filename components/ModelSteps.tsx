@@ -220,7 +220,7 @@ const footprint = [
   { value: "6,000+", label: "Out-of-home locations" },
   { value: "1,400", label: "Theaters" },
   { value: "18,100+", label: "Screens" },
-  { value: "12", label: "Media partners" },
+  { value: "16", label: "Media and service partners" },
 ];
 
 const channels = ["Broadcast TV", "Streaming", "Cinema", "Out-of-home", "Digital", "Live sports"];
