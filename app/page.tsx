@@ -4,6 +4,7 @@ import { Arrow, GetInTouch, SectionHead } from "@/components/ui";
 import { Endorsements, HeroBackdrop } from "@/components/home";
 import { ModelSteps } from "@/components/ModelSteps";
 import { Img } from "@/components/Img";
+import { PartnerTile } from "@/components/PartnerTile";
 
 const slides = [
   { src: "/media/stock/times-square-wide.jpg", company: "Out-of-home", note: "Times Square, New York" },
@@ -219,11 +220,9 @@ export default function HomePage() {
               </Link>
             }
           />
-          <ul className="mt-16 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+          <ul className="mt-16 grid gap-x-6 gap-y-12 sm:grid-cols-2 lg:grid-cols-3">
             {site.partners.map((partner) => (
-              <li key={partner.name} className="overflow-hidden">
-                <Img src={partner.src} alt={partner.name} className="aspect-[2.1/1] w-full object-cover transition-transform duration-700 hover:scale-[1.03]" />
-              </li>
+              <PartnerTile key={partner.name} partner={partner} />
             ))}
           </ul>
         </div>

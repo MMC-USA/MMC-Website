@@ -32,14 +32,17 @@ body {
 
   .display-1 {
     @apply font-display text-[2.75rem] font-normal leading-[1.04] tracking-[-0.025em] sm:text-6xl lg:text-[5.25rem];
+    text-wrap: balance;
   }
 
   .display-2 {
     @apply font-display text-[2.125rem] font-normal leading-[1.1] tracking-[-0.02em] md:text-[2.75rem] lg:text-[3.25rem];
+    text-wrap: balance;
   }
 
   .display-3 {
     @apply font-sans text-xl font-semibold leading-snug tracking-[-0.015em] md:text-[1.375rem];
+    text-wrap: balance;
   }
 
   .title-sm {

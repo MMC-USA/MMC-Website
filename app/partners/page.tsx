@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { site } from "@/lib/content";
 import { GetInTouch, PageHero, SectionHead } from "@/components/ui";
 import { Img } from "@/components/Img";
+import { PartnerTile } from "@/components/PartnerTile";
 
 export const metadata: Metadata = { title: "Limited Partners" };
 
@@ -27,11 +28,9 @@ export default function PartnersPage() {
       <section className="bg-cream py-24 md:py-32">
         <div className="shell">
           <SectionHead eyebrow="Our partners" title={<>Reach across every screen.</>} />
-          <ul className="mt-16 grid gap-6 md:grid-cols-2">
+          <ul className="mt-16 grid gap-x-8 gap-y-14 md:grid-cols-2">
             {site.partners.map((partner) => (
-              <li key={partner.name} className="overflow-hidden">
-                <Img src={partner.src} alt={partner.name} className="aspect-[2.1/1] w-full object-cover transition-transform duration-700 hover:scale-[1.02]" />
-              </li>
+              <PartnerTile key={partner.name} partner={partner} />
             ))}
           </ul>
         </div>

@@ -177,27 +177,40 @@
   "partners": [
     {
       "name": "Sinclair Broadcast",
-      "src": "/media/2025/05/Sinclair-Broadcast.webp"
+      "src": "/media/partners/sinclair.jpg",
+      "category": "Broadcast",
+      "description": "Operates 185 local TV stations in 86 U.S. markets, affiliated with major networks."
     },
     {
       "name": "Atmosphere TV",
-      "src": "/media/2025/05/Atmosphere-TV.webp"
+      "src": "/media/partners/atmosphere.jpg",
+      "category": "Streaming",
+      "description": "The #1 streaming platform for businesses, entertaining customers in venues nationwide."
     },
     {
       "name": "NCM",
-      "src": "/media/2025/05/NCM.webp"
+      "src": "/media/partners/ncm.jpg",
+      "category": "Cinema",
+      "description": "National CineMedia, the largest cinema advertising platform in the U.S."
     },
     {
       "name": "Televisa Univision",
-      "src": "/media/2025/05/Televisa-Univision.webp"
+      "src": "/media/partners/televisa-univision.jpg",
+      "category": "Spanish-language media",
+      "description": "Leading Spanish-language media, producing news, sports, and entertainment."
     },
     {
       "name": "Willow TV",
-      "src": "/media/2025/05/Willow-TV-Live.webp"
+      "src": "/media/partners/willow.jpg",
+      "category": "Sports streaming",
+      "description": "The premier U.S. cricket streaming platform.",
+      "position": "center 85%"
     },
     {
       "name": "Leap Media Group",
-      "src": "/media/2025/05/Leap-Media-Group.webp"
+      "src": "/media/partners/leap.jpg",
+      "category": "Lifestyle TV",
+      "description": "Producer and distributor of travel and lifestyle TV content."
     }
   ],
   "services": [
