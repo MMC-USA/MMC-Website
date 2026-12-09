@@ -18,13 +18,22 @@ const display = Newsreader({
   display: "swap",
 });
 
+const description =
+  "Mercurius Media Capital connects media distribution with high-potential companies through equity-aligned media investments.";
+
 export const metadata: Metadata = {
+  metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_ORIGIN ?? "http://127.0.0.1:3456"),
   title: {
     default: "Mercurius Media Capital — Turning Attention Into Ownership",
     template: "%s — Mercurius Media Capital",
   },
-  description:
-    "Mercurius Media Capital connects media distribution with high-potential companies through equity-aligned media investments.",
+  description,
+  openGraph: {
+    type: "website",
+    siteName: "Mercurius Media Capital",
+    description,
+  },
+  twitter: { card: "summary_large_image", description },
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
