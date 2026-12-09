@@ -41,7 +41,7 @@ const work = [
 
 const featuredSlugs = ["airtasker", "captain-experiences", "realpha-tech-corp"];
 
-const compactLogos = new Set(["puroast-coffee", "storybook", "dermasensor-inc", "edly"]);
+const compactLogos = new Set(["puroast-coffee", "storybook", "dermasensor-inc", "edly", "sell2rent", "instaservice"]);
 
 const doors = [
   {
@@ -184,7 +184,7 @@ export default function HomePage() {
           <SectionHead
             eyebrow="Portfolio"
             title={<>Brands we’ve backed.</>}
-            lead="Eighteen companies across software, consumer, health, climate, and real estate — each with a product people use and a reason to reach America."
+            lead="Twenty-seven companies across software, consumer, health, finance, and real estate — each with a product people use and a reason to reach America."
             action={
               <Link href="/portfolio" className="btn btn-ghost">
                 View all companies <Arrow />

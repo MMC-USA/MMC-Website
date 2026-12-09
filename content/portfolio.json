@@ -26,6 +26,19 @@
     "meta": "Founded In 2020"
   },
   {
+    "slug": "copper",
+    "name": "Copper",
+    "summary": "A financial app for teens and families, built around supervised money, savings, and real-world money habits.",
+    "image": "/media/portfolio/copper.jpg",
+    "logo": "/media/logos/copper.png",
+    "description": [
+      "Copper, based in Seattle, builds financial tools that teach people to earn, save, and spend. It started as a teen banking and financial-literacy app, with parent supervision, savings goals, and a debit card, and now also lets members earn from everyday activity. Copper is a financial technology company, not a bank."
+    ],
+    "website": "https://www.getcopper.com/",
+    "linkedin": "https://www.linkedin.com/company/getcopper",
+    "meta": "Founded In 2019"
+  },
+  {
     "slug": "crushyard",
     "name": "Crushyard",
     "summary": "Crushyard combines indoor pickleball with chef-prepared food and a full bar, creating a vibrant, community-focused eatertainment experience.",
@@ -130,6 +143,58 @@
     "meta": "Founded In 2021"
   },
   {
+    "slug": "instaservice",
+    "name": "InstaService",
+    "summary": "An AI home-services marketplace that matches homeowners with background-checked professionals and upfront pricing.",
+    "image": "/media/portfolio/instaservice.jpg",
+    "logo": "/media/logos/instaservice.png",
+    "description": [
+      "InstaService connects homeowners with vetted local professionals for handyman work, cleaning, plumbing, and larger projects. AI handles discovery, matching, quoting, and scheduling, with transparent pricing and the option to book the same day or request quotes. The company is based in Cupertino."
+    ],
+    "website": "https://www.instaservice.com/",
+    "linkedin": "https://www.linkedin.com/company/instaservice-inc",
+    "meta": "Founded In 2023"
+  },
+  {
+    "slug": "jaca-sugar",
+    "name": "Jaca Sugar",
+    "summary": "An allulose rare-sugar sweetener that tastes and bakes like sugar, with zero net carbs and a zero glycemic index.",
+    "image": "/media/portfolio/jaca-sugar.jpg",
+    "logo": "/media/logos/jaca-sugar.png",
+    "description": [
+      "Jaca is 100% allulose, a rare sugar that tastes, cooks, and bakes like sucrose. Healthy For Life Foods offers it as a low-calorie, zero-net-carb, zero-glycemic sweetener, and it carries FDA GRAS status. The line also includes Jaca Jolt, an allulose energy shot."
+    ],
+    "website": "https://jacasugar.com/",
+    "linkedin": "https://www.linkedin.com/company/jaca",
+    "meta": "Founded In 2019"
+  },
+  {
+    "slug": "larine",
+    "name": "Larine",
+    "summary": "An oral-care brand using nano-hydroxyapatite, the mineral enamel is made of, in toothpaste, gum, and mints.",
+    "image": "/media/portfolio/larine.jpg",
+    "logo": "/media/logos/larine.png",
+    "description": [
+      "Larine, sold as Larineco, makes fluoride-free oral care built around nano-hydroxyapatite, the mineral that makes up tooth enamel. The line includes toothpaste, gum, mints, and pouches for daily enamel support. It is made by Larine C Corporation."
+    ],
+    "website": "https://buylarine.com/",
+    "linkedin": "https://www.linkedin.com/company/larine-co",
+    "meta": "Founded In 2024"
+  },
+  {
+    "slug": "legato",
+    "name": "Legato",
+    "summary": "Hearing glasses with on-frame AI that isolates speech, so conversations stay clear without anything in the ear.",
+    "image": "/media/portfolio/legato.jpg",
+    "logo": "/media/logos/legato.png",
+    "description": [
+      "Legato builds premium eyewear with hearing assistance inside the frame. SpeechSense AI reduces background noise and brings voices forward in real time, through open-ear audio, so nothing sits in the ear. The founding team previously built Bose Frames and launched the first over-the-counter hearing aid."
+    ],
+    "website": "https://www.legatohearing.com/",
+    "linkedin": "https://www.linkedin.com/company/legato-hearing",
+    "meta": "Founded In 2024"
+  },
+  {
     "slug": "lifesafe-technologies",
     "name": "LifeSafe Technologies",
     "summary": "LifeSafe produces eco-friendly, multi-purpose fire extinguishers capable of safely neutralizing various fires, including lithium-ion battery blazes.",
@@ -141,6 +206,19 @@
     "website": "http://www.lifesafetechnologies.com",
     "linkedin": "https://www.linkedin.com/company/lifesafe-technologies/",
     "meta": "Founded In 2015"
+  },
+  {
+    "slug": "loot-mogul",
+    "name": "LootMogul",
+    "summary": "An AI sports platform that turns licensed athlete IP into approved digital identities, content, and fan experiences.",
+    "image": "/media/portfolio/loot-mogul.jpg",
+    "logo": "/media/logos/loot-mogul.png",
+    "description": [
+      "LootMogul, operated by NextGenTM, turns licensed sports intellectual property into digital identities and experiences. Athletes and their representatives approve how a name, voice, and likeness can be used, across education, content, and sponsor programs. The company also built sports games and digital collectibles."
+    ],
+    "website": "https://lootmogul.com/",
+    "linkedin": "https://www.linkedin.com/company/nextgen-tech-media",
+    "meta": "Founded In 2020"
   },
   {
     "slug": "mode-mobile",
@@ -221,6 +299,19 @@
     "meta": "Founded In 2015"
   },
   {
+    "slug": "sell2rent",
+    "name": "Sell2Rent",
+    "summary": "A sale-leaseback marketplace that matches homeowners who need cash with investors, then lets them stay as renters.",
+    "image": "/media/portfolio/sell2rent.jpg",
+    "logo": "/media/logos/sell2rent.png",
+    "description": [
+      "Sell2Rent helps homeowners sell to an investor for cash and, if they choose, keep living in the home as a renter. Homeowners compare offers and sign a lease, while investors get a property with a tenant already in place. The company is based in Miami."
+    ],
+    "website": "https://www.sell2rent.com/",
+    "linkedin": "https://www.linkedin.com/company/sell2rent",
+    "meta": "Founded In 2017"
+  },
+  {
     "slug": "storybook",
     "name": "Storybook",
     "summary": "App designed to help parents improve their children’s sleep.",
@@ -232,5 +323,31 @@
     "website": "https://www.storybook-app.com/en",
     "linkedin": "https://www.linkedin.com/company/storybook-app",
     "meta": "Founded In 2018"
+  },
+  {
+    "slug": "tampon-tribe",
+    "name": "Tampon Tribe",
+    "summary": "Certified organic, plastic-free period care, from tampons and pads to cups and reusable products.",
+    "image": "/media/portfolio/tampon-tribe.jpg",
+    "logo": "/media/logos/tampon-tribe.png",
+    "description": [
+      "Tampon Tribe makes period care from certified organic cotton, with plastic-free, compostable packaging. The range includes tampons, pads, liners, menstrual cups, period underwear, and reusable pads. The cotton is GOTS and ICEA certified. The company was co-founded by Jen and Gaby."
+    ],
+    "website": "https://tampontribe.com/",
+    "linkedin": "https://www.linkedin.com/company/tampon-tribe",
+    "meta": "Founded In 2016"
+  },
+  {
+    "slug": "twincafe",
+    "name": "TwinCafe",
+    "summary": "An AI digital-twin platform that turns a person’s knowledge and judgment into a version of them people can talk to.",
+    "image": "/media/portfolio/twincafe.jpg",
+    "logo": "/media/logos/twincafe.png",
+    "description": [
+      "TwinCafe, formerly AskSila and part of Viven, lets people and organizations create an interactive digital twin of themselves. The twin answers from their own knowledge and judgment, and hands the conversation back when a real person needs to step in. It was co-founded by Ashutosh Garg and Varun Kacholia."
+    ],
+    "website": "https://www.twincafe.com/",
+    "linkedin": "https://www.linkedin.com/company/twincafe",
+    "meta": "Founded In 2025"
   }
 ]
