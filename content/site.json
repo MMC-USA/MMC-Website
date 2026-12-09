@@ -1,0 +1,316 @@
+{
+  "logo": "/media/2025/05/logo.png",
+  "logoLight": "/media/2025/05/light_logo.png",
+  "mark": "/media/2025/06/mobile-comeup-section-image.png",
+  "aboutVideo": "/media/2025/06/About-us-video-v1.mp4",
+  "disclaimerHero": "/media/2025/06/391-1.jpg",
+  "empoweringBg": "/media/2025/05/Empowering-BG-scaled.webp",
+  "campaign": [
+    "/media/2025/06/mobile-comeup-section-image.png",
+    "/media/2025/06/1-3-scaled.jpg",
+    "/media/2025/06/2.jpg",
+    "/media/2025/06/3.jpg",
+    "/media/2025/06/4-2.jpg",
+    "/media/2025/06/5-1-scaled.jpg",
+    "/media/2025/06/6-1.jpg",
+    "/media/2025/06/7.jpg",
+    "/media/2025/06/8-1-scaled.jpg",
+    "/media/2025/06/9.jpg",
+    "/media/2025/06/10-scaled.jpg",
+    "/media/2025/06/11-scaled.jpg",
+    "/media/2025/06/12.jpg",
+    "/media/2025/06/13.png",
+    "/media/2025/06/14.jpg",
+    "/media/2025/06/15-1-scaled.jpg",
+    "/media/2025/06/16-1.jpg",
+    "/media/2025/06/17.png",
+    "/media/2025/06/18.jpeg",
+    "/media/2025/06/19-scaled.webp",
+    "/media/2025/06/20.jpeg",
+    "/media/2025/06/21.jpeg",
+    "/media/2025/06/22.jpg",
+    "/media/2025/06/23.png",
+    "/media/2025/06/24-scaled.jpeg",
+    "/media/2025/06/25-1-scaled.jpg",
+    "/media/2025/06/26.png",
+    "/media/2025/06/27.png",
+    "/media/2025/06/28.jpg",
+    "/media/2025/06/29.jpg",
+    "/media/2025/06/30.jpg",
+    "/media/2025/06/31.jpg"
+  ],
+  "brandLogos": [
+    {
+      "name": "Deskera",
+      "src": "/media/2025/05/deskera-logov1.png",
+      "slug": "deskera"
+    },
+    {
+      "name": "Airtasker",
+      "src": "/media/2025/05/airtasker.png",
+      "slug": "airtasker"
+    },
+    {
+      "name": "RVNGD",
+      "src": "/media/2025/05/rvngd.png",
+      "slug": "rvngo"
+    },
+    {
+      "name": "Edly",
+      "src": "/media/2025/05/edly.png",
+      "slug": "edly"
+    },
+    {
+      "name": "Captain",
+      "src": "/media/2025/05/captain.png",
+      "slug": "captain-experiences"
+    },
+    {
+      "name": "Storybook",
+      "src": "/media/2025/05/storybook.png",
+      "slug": "storybook"
+    },
+    {
+      "name": "reAlpha",
+      "src": "/media/2025/05/realpha.png",
+      "slug": "realpha-tech-corp"
+    }
+  ],
+  "capabilityCards": [
+    "/media/2025/05/01.png",
+    "/media/2025/05/02.webp",
+    "/media/2025/05/03.png",
+    "/media/2025/05/04.png",
+    "/media/2025/05/05.webp",
+    "/media/2025/05/5.1.png",
+    "/media/2025/05/06.png",
+    "/media/2025/05/07.png",
+    "/media/2025/05/08.png",
+    "/media/2025/05/09.png",
+    "/media/2025/05/10.png",
+    "/media/2025/05/10.1.png",
+    "/media/2025/05/11.png",
+    "/media/2025/05/12.png",
+    "/media/2025/05/13.png",
+    "/media/2025/05/14.png",
+    "/media/2025/05/15.png",
+    "/media/2025/05/16.1.png"
+  ],
+  "criteria": [
+    {
+      "title": "Proven Traction",
+      "text": "Functional product showing user engagement",
+      "icon": "/media/2025/05/Traction.png"
+    },
+    {
+      "title": "Stage",
+      "text": "Series A+ funding or equivalent*",
+      "icon": "/media/2025/05/Stage.png"
+    },
+    {
+      "title": "Strategic Growth",
+      "text": "Needs for impactful marketing & branding",
+      "icon": "/media/2025/05/Strategic-Growth.png"
+    },
+    {
+      "title": "Disruptive Potential",
+      "text": "Tech-driven or game-changing innovation",
+      "icon": "/media/2025/05/Disruptive-Potential.png"
+    },
+    {
+      "title": "Behavioral Insight",
+      "text": "Aims to shape new user habits",
+      "icon": "/media/2025/05/Behavioral-Insight.png"
+    }
+  ],
+  "testimonials": [
+    {
+      "name": "Tim Fung",
+      "role": "Founder, Airtasker",
+      "kind": "Portfolio Company",
+      "image": "/media/2025/05/Tim-Fung.png",
+      "quote": "We’re thrilled to be working alongside the awesome team at MMC to create new job opportunities for communities across the U.S. MMC’s expansive portfolio of media partners and their impressive record of investment in media for capital to scale world-changing technology in global markets will be incredibly valuable. We can’t wait to get started!"
+    },
+    {
+      "name": "Jonathan Newar",
+      "role": "Co-Founder & CEO, Captain Experiences",
+      "kind": "Portfolio Company",
+      "image": "/media/2025/05/Jonathan-Newar.png",
+      "quote": "This is a pivotal phase of growth for Captain Experiences. This multimedia strategy investment allows our team to focus on continuing to advance our mission to Unlock the Outdoors, we're pleased to join forces with the fantastic team at MMC and look forward to sharing unforgettable outdoor experiences with people across the U.S.!"
+    },
+    {
+      "name": "Blake Sabatinelli",
+      "role": "CEO, Atmosphere",
+      "kind": "Media Partner",
+      "image": "/media/2025/05/Blake-Sabatinelli.png",
+      "quote": "Atmosphere is excited to partner with MMC and open our premium inventory and viewership to their suite of offerings for investment. MMC has institutionalized a novel investment approach within media, and we are thrilled to partner with the team to invest in amazing companies and activate our network to drive value for the MMC portfolio."
+    },
+    {
+      "name": "Mike Logozzo",
+      "role": "President & Chief Operating Officer, reAlpha",
+      "kind": "Portfolio Company",
+      "image": "/media/2025/05/Mike-Logozzo.png",
+      "quote": "We are thrilled to engage Mercurius Media Capital, whose media expertise will align perfectly with reAlpha’s growth strategy to increase visibility of the brand nationally, we believe this investment and amplification of our market reach will be a significant step towards empowering more individuals to achieve their homeownership dreams."
+    },
+    {
+      "name": "Anant Handa & Ashley Handa",
+      "role": "Co-Founder, Groomie",
+      "kind": "Portfolio Company",
+      "image": "/media/2025/05/Anant-Handa-Ashley-Handa.png",
+      "quote": "Partnering with MMC is a pivotal moment for Groomie. Their media-for-equity model gives us the strategic reach to scale nationally while staying lean and focused. We see this as a major unlock for both brand building and customer acquisition. We’re incredibly excited to bring Groomie to a broader audience through this partnership. This investment allows us to double down on storytelling, brand awareness, and performance marketing—all while maintaining the creative control that makes Groomie unique."
+    },
+    {
+      "name": "Tania Yuki",
+      "role": "Principal, Levalois",
+      "kind": "Venture Partner",
+      "image": "/media/2025/05/Tania-Yuki.png",
+      "quote": "Expanding into the U.S. is a major leap, even for companies with strong local traction. Success depends on the right go-to-market strategy, effective advertising, and local expertise—otherwise, millions can be wasted. I’m excited to help the next wave of global innovators scale successfully."
+    },
+    {
+      "name": "Eli Mandelbaum",
+      "role": "Founder, PluggedIn BD",
+      "kind": "Venture Partner",
+      "image": "/media/2025/05/Eli-Mandelbaum.png",
+      "quote": "With Mercurius Bridge’s innovative approach, Israeli companies can gain visibility, credibility and traction to accelerate growth. By bridging the gap between tech excellence and market influence, Mercurius Bridge empowers startups to scale, turning groundbreaking ideas into globally recognized brands."
+    }
+  ],
+  "partners": [
+    {
+      "name": "Sinclair Broadcast",
+      "src": "/media/2025/05/Sinclair-Broadcast.webp"
+    },
+    {
+      "name": "Atmosphere TV",
+      "src": "/media/2025/05/Atmosphere-TV.webp"
+    },
+    {
+      "name": "NCM",
+      "src": "/media/2025/05/NCM.webp"
+    },
+    {
+      "name": "Televisa Univision",
+      "src": "/media/2025/05/Televisa-Univision.webp"
+    },
+    {
+      "name": "Willow TV",
+      "src": "/media/2025/05/Willow-TV-Live.webp"
+    },
+    {
+      "name": "Leap Media Group",
+      "src": "/media/2025/05/Leap-Media-Group.webp"
+    }
+  ],
+  "services": [
+    {
+      "title": "Targeted Media Planning & Dedicated Support",
+      "text": "We create targeted media plans tailored to your needs, with dedicated team assistance.",
+      "image": "/media/2025/05/Expert-Assistance-Solutions.png"
+    },
+    {
+      "title": "Campaign Execution & Management",
+      "text": "We handle seamless implementation and optimization of your media campaigns.",
+      "image": "/media/2025/05/Campaign-Execution-Management.png"
+    },
+    {
+      "title": "Mercurius Media Capital Partner Ecosystem",
+      "text": "Portfolio companies receive access to partners supporting their growth after investment.",
+      "image": "/media/2025/05/Mercurius-Media-Capital-Partner-Ecosystem.png"
+    }
+  ],
+  "mediaUniverse": "/media/2025/05/Media-Universe.png",
+  "jobs": [
+    {
+      "title": "Senior Manager – Investments & Investor Relations",
+      "tags": [
+        "Investments",
+        "Full-Time"
+      ],
+      "company": "BCCL Worldwide Inc.",
+      "brand": "Mercurius Media Capital",
+      "responsibilities": [
+        "Work with the Directors of Investments and Investor Relations to translate firm-wide priorities into actionable capital deployment strategies and aligned investor communication plans, particularly for the firm’s media-for-equity investment model.",
+        "Prepare investment memoranda, board materials, strategic justification documents, and internal recommendations that inform Investment Committee decisions.",
+        "Evaluate business models, capital efficiency, operating fundamentals, and strategic fit of potential investments through collaboration with functional teams and market research partners.",
+        "Design a structured investment evaluation framework incorporating financial models such as DCF, IRR, LBO, sensitivity analyses, and valuation benchmarking across early, growth, and public market opportunities.",
+        "Conduct market/financial/competitive research including peer comps and KPI benchmarking; translate findings into valuation inputs and investor messaging.",
+        "Design and maintain KPI governance for investor/board reporting; reconcile investor metrics with GAAP and management reporting; prepare investor/board materials.",
+        "Participate in leadership discussions and LP-facing interactions, contributing to due diligence reviews, performance updates, and relationship-building conversations.",
+        "Analyze LP feedback and sentiment using CRM tools and engagement analytics to refine communication touchpoints, assess relationship health, and support capital-raising efforts.",
+        "Execute quarterly investor updates, capital call processes, investor roadshows, and maintain an organized data room aligned with LP reporting standards.",
+        "Perform variance and bridge analyses, driver-based forecasting, and portfolio monitoring; evaluate risk-adjusted returns and cash conversion metrics.",
+        "Coordinate with legal, compliance, and external counsel on deal structuring, term sheet drafting, negotiation of side letters, and post-close processes specific to media-for-equity transactions involving non-cash media valuation.",
+        "Analyze capital allocation workflows, investor segmentation approaches, and return benchmarks to ensure alignment with overall portfolio strategy and the firm’s media-for-equity investment priorities.",
+        "Conduct macroeconomic, industry, and sector-level research using market databases, expert networks, and primary research to assess attractiveness of targeted sectors.",
+        "Build comprehensive financial models, scenario analyses, and return simulations that incorporate assumptions specific to media-for-equity valuations and delivery mechanics.",
+        "Oversee creation of investor communication materials such as quarterly letters, fund summaries, capital call notices, and NAV updates.",
+        "Maintain CRM systems to track investor interactions, reporting requirements, sentiment, and follow-up actions that support capital-raising and relationship management.",
+        "Partner with FP&A, Controllership, Strategy, and Executive Leadership to produce investor-grade deliverables; respond to investor diligence; ensure data lineage, documentation, and internal control compliance."
+      ],
+      "qualifications": [
+        "Proficiency in Investment Management, including portfolio evaluation and monitoring.",
+        "Exceptional problem-solving abilities and attention to detail.",
+        "Bachelor’s degree in any field (advanced degrees or certifications like MBA, CFA preferred).",
+        "Previous experience in investment or fund management is highly desirable."
+      ]
+    }
+  ],
+  "disclaimer": {
+    "title": "Website Disclaimer",
+    "intro": "Important information about the materials on this website.",
+    "paragraphs": [
+      "None of the material on MMC.us is to be construed as a solicitation, recommendation or offer to buy or sell any security, financial product or instrument. Any descriptions of terms set forth herein are only a summary of certain terms, are not intended to be complete, and are qualified in their entirety by the offering documents, subscription documents, and other constituent documents of the applicable fund, which would need to be reviewed in order to receive a comprehensive set of terms and provisions.",
+      "The materials herein (a) are for informational purposes only, (b) are not an offer or solicitation to buy or sell any securities (including interests in the fund), and (C) should not be relied upon to make any investment decisions",
+      "The statements contained in this website that are not purely historical are forward-looking statements. Forward-looking statements can be identified by the use of forward-looking terminology such as anticipate,” “believe,” “continue,” “could,” “estimate,” “expect,” “intends,” “may,” “might,” “plan,” “possible,” “potential,” “predict,” “project,” “should,” “would” and similar expressions may identify forward-looking statements, but the absence of these words does not mean that a statement is not forward-looking.",
+      "No representation or warranty is made as to future performance or any forward-looking statement. Actual events or results may differ materially from those discussed in forward-looking statements as a result of various risks and uncertainties, including:",
+      "The forward-looking statements contained in this website are based on our current expectations and beliefs concerning future developments and their potential effects on us. There can be no assurance that future developments affecting us will be those that we have anticipated. These forward-looking statements involve a number of risks, uncertainties (some of which are beyond our control) or other assumptions that may cause actual results or performance to be materially different from those expressed or implied by these forward-looking statements. Should one or more of these risks or uncertainties materialize, or should any of our assumptions prove incorrect, actual results may vary in material respects from those projected in these forward-looking statements.",
+      "We undertake no obligation to update or revise any forward-looking statements, whether as a result of new information, future events or otherwise, except as may be required under applicable securities laws.",
+      "The Company obtained the industry, market and competitive position data used throughout this website from internal estimates and research as well as from industry publications and research, surveys and studies conducted by third parties. However, this information may prove to be inaccurate because of the method by which the Company obtained some of the data for its estimates or because this information cannot always be verified due to limitations on the availability and reliability of raw data.",
+      "Statements contained in this website may relate to the historical experience of our founders, management team and their affiliates and investments. An investment in the Company is not an investment in any of our founders’ or our management team’s past investments, companies or funds affiliated with them. The historical results of these persons, investments, companies, funds or affiliates is not necessarily indicative of future performance of the Company.",
+      "The Company does not warrant that any content or information contained in this website is accurate, correct, complete or up-to-date, and hereby disclaims any and all liability to any person for any actual or threatened loss or damage caused by errors or omissions, whether such errors or omissions result from negligence, accident or otherwise.",
+      "You should not construe any of the material contained herein as business, financial, investment, hedging, trading, legal, regulatory, tax, or accounting advice nor make MMC.us the primary basis for any investment decisions made by or on behalf of you, your accountants, or your managed or fiduciary accounts. You are encouraged to consult your business advisor, attorney, and tax and accounting advisors concerning any contemplated transactions."
+    ],
+    "bullets": [
+      "our ability to select an appropriate target business or businesses;",
+      "our ability to complete our initial business combination;",
+      "our expectations around the performance of a prospective target business or businesses;",
+      "our success in retaining or recruiting, or changes required in, our officers, key employees or directors following our initial business combination;",
+      "our officers and directors allocating their time to other businesses and potentially having conflicts of interest with our business or in approving our initial business combination;",
+      "our potential ability to obtain additional financing to complete our initial business combination;",
+      "our pool of prospective target businesses;",
+      "our ability to consummate an initial business combination due to the uncertainty resulting from the COVID-19 pandemic and other events (such as terrorist attacks, natural disasters or a significant outbreak of other infectious diseases);",
+      "our securities’ potential liquidity and trading; or",
+      "our financial performance following this offering or following our initial business combination."
+    ]
+  },
+  "stats": [
+    {
+      "value": "50+",
+      "label": "Deals"
+    },
+    {
+      "value": "20",
+      "label": "Years"
+    },
+    {
+      "value": "18",
+      "label": "Portfolio companies"
+    },
+    {
+      "value": "$34M",
+      "label": "Invested"
+    },
+    {
+      "value": "$207M",
+      "label": "Total Media Capital"
+    },
+    {
+      "value": "12",
+      "label": "Media Partners"
+    },
+    {
+      "value": "45+",
+      "label": "Campaigns since inception"
+    }
+  ],
+  "bridgeGif": "/media/bridge/2025/06/Bridge1_1_optimize_1_e2wi04.gif"
+}
