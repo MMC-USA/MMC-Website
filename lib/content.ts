@@ -80,5 +80,5 @@ export const nav = [
   { href: "/team", label: "Team" },
   { href: "/news", label: "Insights" },
   { href: "/bridge", label: "Bridge" },
-  { href: "/contact", label: "Contact" },
+  { href: "mailto:info@mmc.us", label: "Contact" },
 ];

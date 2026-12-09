@@ -149,7 +149,7 @@ export default async function CompanyPage({ params }: { params: Promise<{ slug: 
           <div className="flex flex-col justify-center gap-5 py-14 md:pl-10">
             <p className="display-3">Building something like this?</p>
             <div>
-              <GetInTouch label="Pitch your company" />
+              <GetInTouch intent="company" label="Pitch your company" />
             </div>
           </div>
         </div>

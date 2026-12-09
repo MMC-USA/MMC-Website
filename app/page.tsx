@@ -5,6 +5,7 @@ import { Endorsements, HeroBackdrop } from "@/components/home";
 import { ModelSteps } from "@/components/ModelSteps";
 import { Img } from "@/components/Img";
 import { PartnerTile } from "@/components/PartnerTile";
+import { contactMailto } from "@/lib/mailto";
 
 const slides = [
   { src: "/media/stock/times-square-wide.jpg", company: "Out-of-home", note: "Times Square, New York" },
@@ -275,9 +276,9 @@ export default function HomePage() {
             <div key={door.intent} className="flex flex-col bg-cream p-8 pt-16 md:p-10 md:pt-20">
               <h3 className="display-3 text-plum">{door.title}</h3>
               <p className="mt-4 flex-1 leading-relaxed text-ink/65">{door.text}</p>
-              <Link href={`/contact?intent=${door.intent}`} className="link-arrow mt-10 text-plum">
+              <a href={contactMailto(door.intent)} className="link-arrow mt-10 text-plum">
                 {door.cta} <Arrow />
-              </Link>
+              </a>
             </div>
           ))}
           </div>

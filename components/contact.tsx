@@ -1,44 +1,15 @@
 "use client";
 
-import { createContext, useContext, useEffect, useState } from "react";
+import { useEffect, useState } from "react";
+import { contactEmail, mailto, type ContactIntent } from "@/lib/mailto";
 
-export type ContactIntent = "company" | "partner" | "investor";
+export type { ContactIntent };
 
 const intents: { id: ContactIntent; label: string; hint: string }[] = [
   { id: "company", label: "Company", hint: "Raising media capital" },
   { id: "partner", label: "Media partner", hint: "Contributing inventory" },
   { id: "investor", label: "Investor", hint: "Accredited investors" },
 ];
-
-type ContactContextValue = {
-  open: boolean;
-  intent: ContactIntent;
-  setOpen: (open: boolean) => void;
-  openContact: (intent?: ContactIntent) => void;
-};
-
-const ContactContext = createContext<ContactContextValue>({
-  open: false,
-  intent: "company",
-  setOpen: () => {},
-  openContact: () => {},
-});
-
-export function useContact() {
-  return useContext(ContactContext);
-}
-
-export function ContactProvider({ children }: { children: React.ReactNode }) {
-  const [open, setOpen] = useState(false);
-  const [intent, setIntent] = useState<ContactIntent>("company");
-
-  const openContact = (next: ContactIntent = "company") => {
-    setIntent(next);
-    setOpen(true);
-  };
-
-  return <ContactContext.Provider value={{ open, intent, setOpen, openContact }}>{children}</ContactContext.Provider>;
-}
 
 const inputClass =
   "w-full border-0 border-b border-plum/20 bg-transparent px-0 py-3 text-base text-ink outline-none transition-colors placeholder:text-ink/35 focus:border-plum focus:ring-0";
@@ -75,7 +46,7 @@ export function ContactForm({ initialIntent = "company" }: { initialIntent?: Con
           "",
           String(data.get("message") ?? ""),
         ].join("\n");
-        window.location.href = `mailto:info@mmc.us?subject=${encodeURIComponent(`MMC — ${label}`)}&body=${encodeURIComponent(body)}`;
+        window.location.href = `${mailto(`MMC — ${label}`)}&body=${encodeURIComponent(body)}`;
       }}
     >
       <fieldset>
@@ -110,7 +81,7 @@ export function ContactForm({ initialIntent = "company" }: { initialIntent?: Con
       </label>
       <div className="flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
         <p className="text-sm text-ink/50">
-          Opens an email to info@mmc.us.
+          Opens an email to {contactEmail}.
           {intent === "investor" ? " For accredited investors only." : ""}
         </p>
         <button type="submit" className="btn btn-plum">
@@ -118,55 +89,6 @@ export function ContactForm({ initialIntent = "company" }: { initialIntent?: Con
         </button>
       </div>
     </form>
-  );
-}
-
-export function ContactDialog() {
-  const { open, setOpen, intent } = useContact();
-
-  useEffect(() => {
-    if (!open) return;
-    const onKey = (event: KeyboardEvent) => {
-      if (event.key === "Escape") setOpen(false);
-    };
-    window.addEventListener("keydown", onKey);
-    document.body.style.overflow = "hidden";
-    return () => {
-      window.removeEventListener("keydown", onKey);
-      document.body.style.overflow = "";
-    };
-  }, [open, setOpen]);
-
-  if (!open) return null;
-
-  return (
-    <div className="fixed inset-0 z-[80] flex items-end justify-center bg-plum-950/70 backdrop-blur-sm sm:items-center sm:p-6" onClick={() => setOpen(false)}>
-      <div
-        className="max-h-[92vh] w-full max-w-2xl overflow-auto bg-cream p-8 sm:p-12"
-        onClick={(event) => event.stopPropagation()}
-        role="dialog"
-        aria-modal="true"
-        aria-labelledby="contact-title"
-      >
-        <div className="mb-10 flex items-start justify-between gap-6">
-          <div>
-            <p className="eyebrow text-plum/55">Contact</p>
-            <h2 id="contact-title" className="display-3 mt-3 text-plum">
-              Let’s work together.
-            </h2>
-          </div>
-          <button
-            type="button"
-            className="flex h-10 w-10 shrink-0 items-center justify-center border border-plum/15 text-xl text-plum hover:border-plum"
-            onClick={() => setOpen(false)}
-            aria-label="Close"
-          >
-            ×
-          </button>
-        </div>
-        <ContactForm key={intent} initialIntent={intent} />
-      </div>
-    </div>
   );
 }
 
@@ -178,7 +100,7 @@ export function Newsletter() {
           <p className="eyebrow text-plum/55">Stay updated</p>
           <h2 className="display-3 mt-3">Insights from the firm, by email.</h2>
         </div>
-        <a className="btn btn-plum self-start md:self-auto" href="mailto:info@mmc.us?subject=Add%20me%20to%20the%20MMC%20list">
+        <a className="btn btn-plum self-start md:self-auto" href={mailto("Add me to the MMC list")}>
           Join the list
         </a>
       </div>

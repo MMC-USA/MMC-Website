@@ -1,6 +1,6 @@
 "use client";
 
-import { useContact, type ContactIntent } from "./contact";
+import { contactMailto, mailto, type ContactIntent } from "@/lib/mailto";
 import { Img } from "@/components/Img";
 
 export function Arrow({ className = "h-3 w-4" }: { className?: string }) {
@@ -33,19 +33,20 @@ export function LinkedInIcon({ className = "h-4 w-4" }: { className?: string }) 
 export function GetInTouch({
   tone = "gold",
   className = "",
-  intent = "company",
+  intent,
+  subject,
   label = "Get in touch",
 }: {
   tone?: "gold" | "plum" | "ghost-light" | "ghost";
   className?: string;
   intent?: ContactIntent;
+  subject?: string;
   label?: string;
 }) {
-  const { openContact } = useContact();
   return (
-    <button type="button" className={`btn btn-${tone} ${className}`} onClick={() => openContact(intent)}>
+    <a href={subject ? mailto(subject) : contactMailto(intent)} className={`btn btn-${tone} ${className}`}>
       {label} <Arrow />
-    </button>
+    </a>
   );
 }
 

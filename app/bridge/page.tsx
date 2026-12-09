@@ -56,7 +56,7 @@ export default function BridgePage() {
         subtitle="A path into the United States for global companies with real traction at home — media capital, plus a local network to land and scale."
         image="/media/2025/06/391-1.jpg"
       >
-        <GetInTouch label="Apply to Bridge" />
+        <GetInTouch subject="Applying to Mercurius Bridge" label="Apply to Bridge" />
       </PageHero>
 
       <section className="bg-cream py-24 md:py-32">

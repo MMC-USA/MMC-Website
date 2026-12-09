@@ -19,7 +19,7 @@ export default function PortfolioPage() {
         subtitle="We partner with ambitious founders building the next generation of standout brands — and amplify them through media, storytelling, and strategic support."
         image="/media/2025/06/21.jpeg"
       >
-        <GetInTouch label="Pitch your company" />
+        <GetInTouch intent="company" label="Pitch your company" />
       </PageHero>
       <section className="bg-cream py-24 md:py-32">
         <div className="shell">

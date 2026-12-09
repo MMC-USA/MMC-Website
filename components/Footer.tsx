@@ -2,6 +2,7 @@ import Link from "next/link";
 import { site } from "@/lib/content";
 import { Arrow, LinkedInIcon } from "./ui";
 import { Img } from "@/components/Img";
+import { contactMailto, mailto } from "@/lib/mailto";
 
 const columns = [
   {
@@ -19,7 +20,7 @@ const columns = [
       { href: "/portfolio", label: "Portfolio" },
       { href: "/bridge", label: "Mercurius Bridge" },
       { href: "/news", label: "Insights" },
-      { href: "/contact", label: "Contact" },
+      { href: "mailto:info@mmc.us", label: "Contact" },
     ],
   },
 ];
@@ -33,9 +34,9 @@ export function Footer() {
             Let’s build something
             <span className="text-cream/45"> worth owning.</span>
           </h2>
-          <Link href="/contact" className="btn btn-gold self-start md:self-auto">
+          <a href={contactMailto()} className="btn btn-gold self-start md:self-auto">
             Start a conversation <Arrow />
-          </Link>
+          </a>
         </div>
       </div>
 
@@ -67,7 +68,7 @@ export function Footer() {
             <br />
             Redwood City, CA 94065
           </address>
-          <a href="mailto:info@mmc.us" className="mt-4 block text-cream hover:text-gold">
+          <a href={mailto()} className="mt-4 block text-cream hover:text-gold">
             info@mmc.us
           </a>
           <a
