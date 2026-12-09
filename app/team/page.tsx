@@ -1,15 +1,41 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { founders, teamGroups } from "@/lib/content";
+import { allPeople, founders, teamGroups } from "@/lib/content";
 import { Arrow, GetInTouch, LinkedInIcon, PageHero, SectionHead } from "@/components/ui";
 import { TeamDirectory } from "@/components/Interactive";
 import { Img } from "@/components/Img";
 
-export const metadata: Metadata = { title: "Team" };
+import { JsonLd } from "@/components/JsonLd";
+import { absoluteUrl, breadcrumbSchema, pageMeta } from "@/lib/seo";
+
+export const metadata: Metadata = pageMeta({
+  title: "Team",
+  description: "The Mercurius Media Capital team, founded in 2023 by Satyan Gajwani and Piyush Puri.",
+  path: "/team/",
+});
 
 export default function TeamPage() {
+  const people = allPeople();
   return (
     <>
+      <JsonLd
+        data={[
+          breadcrumbSchema([
+            { name: "Home", path: "/" },
+            { name: "Team", path: "/team/" },
+          ]),
+          {
+            "@type": "ItemList",
+            name: "Mercurius Media Capital team",
+            itemListElement: people.map((person, index) => ({
+              "@type": "ListItem",
+              position: index + 1,
+              name: person.name,
+              url: absoluteUrl(`/team/${person.slug}/`),
+            })),
+          },
+        ]}
+      />
       <PageHero
         eyebrow="Team"
         title={

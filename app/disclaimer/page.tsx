@@ -2,7 +2,14 @@ import type { Metadata } from "next";
 import { site } from "@/lib/content";
 import { PageHero } from "@/components/ui";
 
-export const metadata: Metadata = { title: "Disclaimer" };
+import { JsonLd } from "@/components/JsonLd";
+import { breadcrumbSchema, pageMeta } from "@/lib/seo";
+
+export const metadata: Metadata = pageMeta({
+  title: "Disclaimer",
+  description: "Disclosures for Mercurius Media Capital. Past performance is not indicative of future results.",
+  path: "/disclaimer/",
+});
 
 export default function DisclaimerPage() {
   const copy = site.disclaimer;
@@ -11,6 +18,12 @@ export default function DisclaimerPage() {
 
   return (
     <>
+      <JsonLd
+        data={breadcrumbSchema([
+          { name: "Home", path: "/" },
+          { name: "Disclaimer", path: "/disclaimer/" },
+        ])}
+      />
       <PageHero eyebrow="Legal" title="Website disclaimer" subtitle={copy.intro} />
       <section className="bg-cream py-24 md:py-32">
         <div className="shell grid gap-12 lg:grid-cols-12">

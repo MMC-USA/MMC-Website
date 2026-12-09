@@ -4,7 +4,14 @@ import { portfolio, site, type PortfolioCompany } from "@/lib/content";
 import { Arrow, GetInTouch, PageHero, SectionHead } from "@/components/ui";
 import { Img } from "@/components/Img";
 
-export const metadata: Metadata = { title: "Mercurius Bridge" };
+import { JsonLd } from "@/components/JsonLd";
+import { breadcrumbSchema, pageMeta } from "@/lib/seo";
+
+export const metadata: Metadata = pageMeta({
+  title: "Mercurius Bridge",
+  description: "Mercurius Bridge helps global companies with traction at home enter the United States with media capital and a local network.",
+  path: "/bridge/",
+});
 
 const pillars = [
   {
@@ -45,6 +52,12 @@ export default function BridgePage() {
 
   return (
     <>
+      <JsonLd
+        data={breadcrumbSchema([
+          { name: "Home", path: "/" },
+          { name: "Mercurius Bridge", path: "/bridge/" },
+        ])}
+      />
       <PageHero
         eyebrow="A Mercurius Media Capital initiative"
         title={

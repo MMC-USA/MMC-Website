@@ -4,8 +4,15 @@ import { site } from "@/lib/content";
 import { Arrow, GetInTouch, PageHero, SectionHead } from "@/components/ui";
 import { Faq } from "@/components/Interactive";
 import { asset } from "@/lib/asset";
+import { JsonLd } from "@/components/JsonLd";
+import { breadcrumbSchema, faqSchema, pageMeta } from "@/lib/seo";
 
-export const metadata: Metadata = { title: "The Model" };
+export const metadata: Metadata = pageMeta({
+  title: "The Model",
+  description:
+    "How Mercurius Media Capital turns media inventory into equity: media capital versus a cash round, what MMC looks for, and the U.S. media footprint.",
+  path: "/model/",
+});
 
 const faqs = [
   {
@@ -29,7 +36,7 @@ const faqs = [
   },
   {
     q: "How do we reach you?",
-    a: ["Use the contact page, or write to info@mmc.us."],
+    a: ["Write to info@mmc.us. Companies, media partners, and accredited investors each get a reply from the right person."],
   },
 ];
 
@@ -52,6 +59,15 @@ const offers = [
 export default function ModelPage() {
   return (
     <>
+      <JsonLd
+        data={[
+          faqSchema(faqs.map((item) => ({ q: item.q, a: item.a.join(" ") }))),
+          breadcrumbSchema([
+            { name: "Home", path: "/" },
+            { name: "The Model", path: "/model/" },
+          ]),
+        ]}
+      />
       <PageHero
         eyebrow="The model"
         title={

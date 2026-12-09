@@ -4,6 +4,8 @@ import { notFound } from "next/navigation";
 import { companyBySlug, news, portfolio, type PortfolioCompany } from "@/lib/content";
 import { Arrow, ExternalArrow, GetInTouch, LinkedInIcon } from "@/components/ui";
 import { Img } from "@/components/Img";
+import { JsonLd } from "@/components/JsonLd";
+import { absoluteUrl, breadcrumbSchema, pageMeta } from "@/lib/seo";
 
 export function generateStaticParams() {
   return portfolio.map((company) => ({ slug: company.slug }));
@@ -12,7 +14,12 @@ export function generateStaticParams() {
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
   const { slug } = await params;
   const company = companyBySlug(slug);
-  return { title: company?.name ?? "Portfolio" };
+  if (!company) return { title: "Portfolio" };
+  return pageMeta({
+    title: company.name,
+    description: company.summary,
+    path: `/portfolio/${company.slug}/`,
+  });
 }
 
 function coverageFor(company: PortfolioCompany) {
@@ -41,6 +48,22 @@ export default async function CompanyPage({ params }: { params: Promise<{ slug: 
 
   return (
     <>
+      <JsonLd
+        data={[
+          breadcrumbSchema([
+            { name: "Home", path: "/" },
+            { name: "Portfolio", path: "/portfolio/" },
+            { name: company.name, path: `/portfolio/${company.slug}/` },
+          ]),
+          {
+            "@type": "Organization",
+            name: company.name,
+            description: company.summary,
+            url: company.website || absoluteUrl(`/portfolio/${company.slug}/`),
+            image: absoluteUrl(company.image),
+          },
+        ]}
+      />
       <section className="bg-plum text-cream">
         <div className="shell grid gap-12 pb-20 pt-36 md:pt-44 lg:grid-cols-12 lg:items-end">
           <div className="lg:col-span-6">

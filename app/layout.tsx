@@ -3,6 +3,8 @@ import { Inter, Newsreader } from "next/font/google";
 import "./globals.css";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
+import { JsonLd } from "@/components/JsonLd";
+import { absoluteUrl, firmDescription, organizationSchema, siteOrigin } from "@/lib/seo";
 
 const sans = Inter({
   subsets: ["latin"],
@@ -18,28 +20,32 @@ const display = Newsreader({
   display: "swap",
 });
 
-const description =
-  "Mercurius Media Capital connects media distribution with high-potential companies through equity-aligned media investments.";
-
 export const metadata: Metadata = {
-  metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_ORIGIN ?? "http://127.0.0.1:3456"),
+  metadataBase: new URL(siteOrigin),
   title: {
-    default: "Mercurius Media Capital — Turning Attention Into Ownership",
+    default: "Mercurius Media Capital — Media for Equity",
     template: "%s — Mercurius Media Capital",
   },
-  description,
+  description: firmDescription,
+  applicationName: "Mercurius Media Capital",
+  authors: [{ name: "Mercurius Media Capital", url: "/" }],
+  creator: "Mercurius Media Capital",
   openGraph: {
     type: "website",
     siteName: "Mercurius Media Capital",
-    description,
+    locale: "en_US",
+    description: firmDescription,
+    url: absoluteUrl("/"),
   },
-  twitter: { card: "summary_large_image", description },
+  twitter: { card: "summary_large_image", description: firmDescription },
+  robots: { index: true, follow: true },
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="en" className={`${sans.variable} ${display.variable}`}>
       <body>
+        <JsonLd data={organizationSchema()} />
         <a
           href="#content"
           className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[90] focus:bg-cream focus:px-4 focus:py-2 focus:text-plum"

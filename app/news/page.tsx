@@ -4,7 +4,14 @@ import { ExternalArrow, PageHero } from "@/components/ui";
 import { NewsBoard } from "@/components/Interactive";
 import { Newsletter } from "@/components/contact";
 
-export const metadata: Metadata = { title: "Insights" };
+import { JsonLd } from "@/components/JsonLd";
+import { breadcrumbSchema, pageMeta } from "@/lib/seo";
+
+export const metadata: Metadata = pageMeta({
+  title: "Insights",
+  description: "Press releases and coverage of Mercurius Media Capital investments and the media-for-equity model.",
+  path: "/news/",
+});
 
 export default function NewsPage() {
   const lead = news.find((item) => item.category === "Press Release") ?? news[0];
@@ -12,6 +19,29 @@ export default function NewsPage() {
 
   return (
     <>
+      <JsonLd
+        data={[
+          breadcrumbSchema([
+            { name: "Home", path: "/" },
+            { name: "Insights", path: "/news/" },
+          ]),
+          {
+            "@type": "ItemList",
+            name: "Mercurius Media Capital insights",
+            itemListElement: news.map((item, index) => ({
+              "@type": "ListItem",
+              position: index + 1,
+              item: {
+                "@type": "NewsArticle",
+                headline: item.title,
+                datePublished: Number.isNaN(new Date(item.date).getTime()) ? item.date : new Date(item.date).toISOString().slice(0, 10),
+                url: item.href,
+                ...(item.source ? { publisher: { "@type": "Organization", name: item.source } } : {}),
+              },
+            })),
+          },
+        ]}
+      />
       <PageHero
         eyebrow="News & insights"
         title={

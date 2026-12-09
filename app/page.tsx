@@ -6,6 +6,13 @@ import { ModelSteps } from "@/components/ModelSteps";
 import { Img } from "@/components/Img";
 import { PartnerTile } from "@/components/PartnerTile";
 import { contactMailto } from "@/lib/mailto";
+import { JsonLd } from "@/components/JsonLd";
+import { breadcrumbSchema, faqSchema, firmAnswers, pageMeta } from "@/lib/seo";
+
+export const metadata = pageMeta({
+  description: firmAnswers[0].a,
+  path: "/",
+});
 
 const slides = [
   { src: "/media/stock/times-square-wide.jpg", company: "Out-of-home", note: "Times Square, New York" },
@@ -117,6 +124,24 @@ export default function HomePage() {
             </div>
           </div>
         </div>
+      </section>
+
+      <section className="border-t border-plum/10 bg-white py-24 md:py-32">
+        <div className="shell grid gap-12 lg:grid-cols-12">
+          <div className="lg:col-span-4">
+            <p className="eyebrow text-plum/55">The firm</p>
+            <h2 className="display-2 mt-4 text-plum">Media capital, defined.</h2>
+          </div>
+          <dl className="lg:col-span-8">
+            {firmAnswers.map((item) => (
+              <div key={item.q} className="border-t border-plum/15 py-8 first:border-t-0 first:pt-0">
+                <dt className="title-sm text-plum">{item.q}</dt>
+                <dd className="mt-3 max-w-2xl text-[17px] leading-relaxed text-ink/70">{item.a}</dd>
+              </div>
+            ))}
+          </dl>
+        </div>
+        <JsonLd data={[faqSchema(firmAnswers), breadcrumbSchema([{ name: "Home", path: "/" }])]} />
       </section>
 
       <section className="border-t border-plum/10 bg-cream pb-24 md:pb-32">

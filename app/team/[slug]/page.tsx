@@ -4,6 +4,8 @@ import { notFound } from "next/navigation";
 import { allPeople, personBySlug } from "@/lib/content";
 import { Arrow, LinkedInIcon } from "@/components/ui";
 import { Img } from "@/components/Img";
+import { JsonLd } from "@/components/JsonLd";
+import { absoluteUrl, breadcrumbSchema, firm, pageMeta } from "@/lib/seo";
 
 export function generateStaticParams() {
   return allPeople().map((person) => ({ slug: person.slug }));
@@ -12,7 +14,12 @@ export function generateStaticParams() {
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
   const { slug } = await params;
   const person = personBySlug(slug);
-  return { title: person ? `${person.name}, ${person.role}` : "Team" };
+  if (!person) return { title: "Team" };
+  return pageMeta({
+    title: `${person.name}, ${person.role}`,
+    description: person.summary || `${person.name} is ${person.role} at Mercurius Media Capital.`,
+    path: `/team/${person.slug}/`,
+  });
 }
 
 export default async function PersonPage({ params }: { params: Promise<{ slug: string }> }) {
@@ -27,6 +34,25 @@ export default async function PersonPage({ params }: { params: Promise<{ slug: s
 
   return (
     <>
+      <JsonLd
+        data={[
+          breadcrumbSchema([
+            { name: "Home", path: "/" },
+            { name: "Team", path: "/team/" },
+            { name: person.name, path: `/team/${person.slug}/` },
+          ]),
+          {
+            "@type": "Person",
+            name: person.name,
+            jobTitle: person.role,
+            description: person.summary,
+            image: absoluteUrl(person.image),
+            url: absoluteUrl(`/team/${person.slug}/`),
+            worksFor: { "@type": "Organization", name: firm.name, url: absoluteUrl("/") },
+            ...(person.linkedin ? { sameAs: [person.linkedin] } : {}),
+          },
+        ]}
+      />
       <section className="bg-plum text-cream">
         <div className="shell grid gap-12 pb-20 pt-36 md:pt-44 lg:grid-cols-12 lg:items-end">
           <div className="lg:col-span-7">

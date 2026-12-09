@@ -4,13 +4,38 @@ import { GetInTouch, PageHero, SectionHead } from "@/components/ui";
 import { Img } from "@/components/Img";
 import { PartnerTile } from "@/components/PartnerTile";
 
-export const metadata: Metadata = { title: "Limited Partners" };
+import { JsonLd } from "@/components/JsonLd";
+import { breadcrumbSchema, pageMeta } from "@/lib/seo";
+
+export const metadata: Metadata = pageMeta({
+  title: "Limited Partners",
+  description: "Media partners that contribute inventory to Mercurius Media Capital, including Sinclair, Atmosphere TV, NCM, Televisa Univision, Willow TV, and Leap Media Group.",
+  path: "/partners/",
+});
 
 export default function PartnersPage() {
   const atmosphere = site.testimonials.find((item) => item.name === "Blake Sabatinelli");
 
   return (
     <>
+      <JsonLd
+        data={[
+          breadcrumbSchema([
+            { name: "Home", path: "/" },
+            { name: "Limited Partners", path: "/partners/" },
+          ]),
+          {
+            "@type": "ItemList",
+            name: "MMC media partners",
+            itemListElement: site.partners.map((partner, index) => ({
+              "@type": "ListItem",
+              position: index + 1,
+              name: partner.name,
+              description: partner.description,
+            })),
+          },
+        ]}
+      />
       <PageHero
         eyebrow="Limited partners"
         title={

@@ -1,5 +1,16 @@
+import type { Metadata } from "next";
 import { notFound, redirect } from "next/navigation";
 import { news, newsBySlug } from "@/lib/content";
+
+export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
+  const { slug } = await params;
+  const item = newsBySlug(slug);
+  return {
+    title: item?.title ?? "Insights",
+    robots: { index: false, follow: true },
+    alternates: item?.href ? { canonical: item.href } : undefined,
+  };
+}
 
 export function generateStaticParams() {
   return news.map((item) => ({ slug: item.slug }));

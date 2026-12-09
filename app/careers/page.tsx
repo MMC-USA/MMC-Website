@@ -4,12 +4,25 @@ import type { Job } from "@/lib/content";
 import { PageHero, SectionHead } from "@/components/ui";
 import { JobList } from "@/components/Interactive";
 
-export const metadata: Metadata = { title: "Careers" };
+import { JsonLd } from "@/components/JsonLd";
+import { breadcrumbSchema, pageMeta } from "@/lib/seo";
+
+export const metadata: Metadata = pageMeta({
+  title: "Careers",
+  description: "Open roles at Mercurius Media Capital in Redwood City, California.",
+  path: "/careers/",
+});
 
 export default function CareersPage() {
   const jobs = site.jobs as Job[];
   return (
     <>
+      <JsonLd
+        data={breadcrumbSchema([
+          { name: "Home", path: "/" },
+          { name: "Careers", path: "/careers/" },
+        ])}
+      />
       <PageHero
         eyebrow="Careers"
         title={
