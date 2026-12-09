@@ -33,6 +33,7 @@ export type NewsItem = {
   category: string;
   date: string;
   source: string;
+  excerpt?: string;
 };
 
 export type Job = {

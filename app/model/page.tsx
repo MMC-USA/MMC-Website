@@ -36,7 +36,11 @@ const faqs = [
   },
   {
     q: "Do you work with other media partners?",
-    a: ["We are always interested in speaking with media companies that want to join the asset pool. Get in touch and choose “Media partner.”"],
+    a: ["Yes. Media companies and service providers can join the pool. Investor Relations is at Devesh@mmc.us."],
+  },
+  {
+    q: "What is services for equity?",
+    a: ["MMC is extending media for equity so service partners can join the fund. Portfolio companies then draw on a wider network of growth resources, and those partners share in the value they help create."],
   },
   {
     q: "How do we reach you?",
@@ -98,6 +102,9 @@ export default function ModelPage() {
             </p>
             <p>
               Piyush Puri, CFA, President of The Times of India Group’s North America operations, has led more than 40 media-for-equity investments. Together, the founders have been part of more than 50 deals, and built a pooled media investment platform that aligns media companies with the businesses they help grow.
+            </p>
+            <p>
+              At the 2026 MMC Summit in Half Moon Bay, Piyush described the bet the two made when they started the firm: as building a product gets easier, getting found and trusted gets harder. More than 100 people from over 60 companies met around the theme “Turning Attention into Distribution.” MMC is now extending the same idea beyond media, bringing service partners into the fund so portfolio companies can draw on a wider set of growth resources.
             </p>
           </div>
         </div>

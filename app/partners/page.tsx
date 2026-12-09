@@ -44,7 +44,7 @@ export default function PartnersPage() {
             <span className="block italic text-gold">the model.</span>
           </>
         }
-        subtitle="Broadcast, streaming, cinema, and out-of-home companies contribute premium inventory to the MMC pool — and participate in the value it creates."
+        subtitle="Broadcast, streaming, cinema, out-of-home, digital, and social partners contribute inventory to the MMC pool — and participate in the value it creates. The network reaches 150 million U.S. adults."
         image="/media/stock/stadium-bowl.jpg"
       >
         <GetInTouch intent="partner" label="Become a partner" />
@@ -58,6 +58,24 @@ export default function PartnersPage() {
               <PartnerTile key={partner.name} partner={partner} />
             ))}
           </ul>
+          <div className="mt-20 grid gap-10 border-t border-plum pt-12 lg:grid-cols-12">
+            <p className="eyebrow text-plum/55 lg:col-span-3">Also in the pool</p>
+            <div className="space-y-5 text-lg leading-relaxed text-ink/75 lg:col-span-8">
+              <p>
+                Limited partners named by the firm also include A+E Global Media and Entrepreneur, alongside Sinclair, TelevisaUnivision, National CineMedia, Atmosphere TV, and Willow TV. Sixteen media and service partners have committed $242 million in media capital.
+              </p>
+              <p>
+                At the 2026 summit, a media panel moderated by Victor Garcia of TelevisaUnivision brought together Andrew Schnell of Sinclair, Mike Rosen of NCM, Sidharth Malhotra of Snap, and Sharon Rechter of First Media US. The question they took up was who captures the value of attention as audiences split across broadcast, cinema, digital, and social.
+              </p>
+              <p>
+                MMC is extending the pool to service partners. Media companies and service providers can reach Investor Relations at{" "}
+                <a href="mailto:Devesh@mmc.us" className="text-plum underline decoration-plum/30 underline-offset-4">
+                  Devesh@mmc.us
+                </a>
+                .
+              </p>
+            </div>
+          </div>
         </div>
       </section>
 

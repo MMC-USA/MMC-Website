@@ -60,6 +60,7 @@ export default function NewsPage() {
             <div className="lg:col-span-8">
               <p className="eyebrow text-gold-600">Latest · {lead.category}</p>
               <h2 className="display-2 mt-5 text-plum transition-colors group-hover:text-plum-600">{lead.title}</h2>
+              {lead.excerpt ? <p className="mt-6 max-w-2xl text-lg leading-relaxed text-ink/70">{lead.excerpt}</p> : null}
             </div>
             <div className="flex items-center justify-between gap-6 text-ink/60 lg:col-span-4 lg:justify-end">
               <span>

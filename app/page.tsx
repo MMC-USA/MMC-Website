@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { founders, portfolio, site, type PortfolioCompany } from "@/lib/content";
-import { Arrow, GetInTouch, SectionHead } from "@/components/ui";
+import { Arrow, ExternalArrow, GetInTouch, SectionHead } from "@/components/ui";
 import { Endorsements, HeroBackdrop } from "@/components/home";
 import { ModelSteps } from "@/components/ModelSteps";
 import { Img } from "@/components/Img";
@@ -43,6 +43,33 @@ const featuredSlugs = ["airtasker", "captain-experiences", "realpha-tech-corp"];
 
 const compactLogos = new Set(["puroast-coffee", "storybook", "dermasensor-inc", "edly", "sell2rent", "instaservice"]);
 
+const announcements = [
+  {
+    date: "December 2, 2026",
+    source: "Business Wire",
+    title: "A $1 million investment in Tampon Tribe",
+    text: "MMC is backing Tampon Tribe, the certified-organic, plastic-free period-care company founded by Jennifer Eden and Gabriela Alves, to expand awareness and distribution. The company reports more than 10 million organic tampons sold, more than 10 million plastic applicators kept out of landfills and oceans, availability in more than 850 U.S. stores, and supply to more than 1,700 hotels, schools, and businesses.",
+    href: "https://www.businesswire.com/news/home/20261202596489/en/Mercurius-Media-Capital-Invests-%241M-in-Tampon-Tribe-to-Scale-Plastic-Free-Period-Care",
+    company: "/portfolio/tampon-tribe",
+  },
+  {
+    date: "July 6, 2026",
+    source: "FinanceWire",
+    title: "A $2 million media round for InstaService",
+    text: "MMC made a $2 million media-for-equity investment in InstaService’s seed round, with founders Venkatesh Ragala and Madhuri Kalahasti, to support nationwide customer growth. The company reports more than 7,000 vetted providers and more than 22,000 customers.",
+    href: "https://financewire.com/2026/07/06/instaservice-secures-2-million-investment-from-mercurius-media-capital-to-fuel-nationwide-customer-growth/",
+    company: "/portfolio/instaservice",
+  },
+  {
+    date: "January 6–9, 2027",
+    source: "LinkedIn",
+    title: "The team will be at CES in Las Vegas",
+    text: "Founding Partner Piyush Puri, Principal of Investor Relations Devesh Ramchandani, and Director of Investments Kiran Shah will be in Las Vegas for CES. The firm invited consumer brands, media platforms, and investors to meet them there.",
+    href: "https://www.linkedin.com/company/mercuriusventurecapital",
+    company: "",
+  },
+];
+
 const doors = [
   {
     intent: "company",
@@ -52,9 +79,9 @@ const doors = [
   },
   {
     intent: "partner",
-    title: "For media partners",
-    text: "You have premium inventory and want to own a share of the companies your audience helps build.",
-    cta: "Join the media pool",
+    title: "For media and service partners",
+    text: "You have premium inventory, or a service growing companies need, and want to own a share of the businesses you help build.",
+    cta: "Join the pool",
   },
   {
     intent: "investor",
@@ -113,6 +140,9 @@ export default function HomePage() {
             <p className="font-display text-3xl leading-[1.25] text-plum md:text-[2.75rem] md:leading-[1.2]">
               We operate at the intersection of media, capital, and company building. By structuring premium media distribution as growth capital, we give a select set of companies privileged access to scaled U.S. audiences
               <span className="text-plum/45"> — and our media partners own a share of the value their attention creates.</span>
+            </p>
+            <p className="mt-8 max-w-3xl text-lg leading-relaxed text-ink/70">
+              Building a product has never been easier; getting found and trusted has never been harder. MMC’s mission is to close that gap. Sixteen media and service partners, including Sinclair, TelevisaUnivision, A+E Global Media, National CineMedia, Atmosphere TV, Willow TV, and Entrepreneur, have committed $242 million in media capital across 27 companies, reaching 150 million U.S. adults.
             </p>
             <div className="mt-12 flex flex-wrap gap-x-10 gap-y-4">
               <Link href="/model" className="link-arrow text-plum">
@@ -234,7 +264,54 @@ export default function HomePage() {
         </div>
       </section>
 
-      <section className="bg-white py-24 md:py-32">
+      <section className="border-t border-plum/10 bg-white py-24 md:py-32">
+        <div className="shell">
+          <SectionHead
+            eyebrow="Announcements"
+            title={<>What the firm has said.</>}
+            lead="Recent investments and plans, in the firm’s own words and in the coverage that followed."
+            action={
+              <Link href="/news" className="btn btn-ghost">
+                All insights <Arrow />
+              </Link>
+            }
+          />
+          <div className="mt-16 grid gap-px bg-plum/10 lg:grid-cols-3">
+            {announcements.map((item) => (
+              <article key={item.title} className="flex flex-col bg-white p-8 md:p-10">
+                <p className="text-sm text-ink/50">
+                  {item.date} · {item.source}
+                </p>
+                <h3 className="display-3 mt-4 text-plum">{item.title}</h3>
+                <p className="mt-4 flex-1 leading-relaxed text-ink/70">{item.text}</p>
+                <div className="mt-8 flex flex-wrap gap-x-6 gap-y-3">
+                  <a href={item.href} target="_blank" rel="noreferrer" className="link-arrow text-plum">
+                    Read the announcement <ExternalArrow />
+                  </a>
+                  {item.company ? (
+                    <Link href={item.company} className="link-arrow text-plum">
+                      Company <Arrow />
+                    </Link>
+                  ) : null}
+                </div>
+              </article>
+            ))}
+          </div>
+          <figure className="mt-px border border-plum/10 bg-cream p-8 md:p-12">
+            <blockquote className="max-w-4xl font-display text-2xl leading-snug text-plum md:text-3xl">
+              As building a product gets easier, distribution becomes the harder problem. When anyone can build, distribution is the new moat.
+            </blockquote>
+            <figcaption className="mt-6 text-sm text-ink/55">
+              Piyush Puri, founding partner, on the 2026 MMC Summit in Half Moon Bay. More than 100 people from over 60 companies gathered around the theme “Turning Attention into Distribution.” The firm is extending the model from media for equity into services for equity.{" "}
+              <a href="https://www.linkedin.com/company/mercuriusventurecapital" target="_blank" rel="noreferrer" className="text-plum underline decoration-plum/30 underline-offset-4">
+                Mercurius on LinkedIn
+              </a>
+            </figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section className="border-t border-plum/10 bg-white py-24 md:py-32">
         <div className="shell">
           <SectionHead
             eyebrow="Limited partners"
