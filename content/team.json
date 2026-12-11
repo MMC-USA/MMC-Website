@@ -37,6 +37,20 @@
       "label": "Experts",
       "members": [
         {
+          "slug": "gregg-colvin-strategic-partner",
+          "name": "Gregg Colvin",
+          "role": "Strategic Partner",
+          "image": "/media/2026/01/Gregg-Colvin.webp",
+          "summary": "Gregg Colvin is a senior media executive, entrepreneur, and board member recognized for revitalizing, transforming, and accelerating businesses. He has held leadership roles at Fox and Universal McCann and has led emerging brands that challenge existing ecosystems, operating at t",
+          "linkedin": "",
+          "category": "Experts",
+          "bio": [
+            "Gregg Colvin is a senior media executive, entrepreneur, and board member recognized for revitalizing, transforming, and accelerating businesses. He has held leadership roles at Fox and Universal McCann and has led emerging brands that challenge existing ecosystems, operating at the intersection of media, sports, and technology.",
+            "Most recently, Gregg served as CEO of 1/ST Content and CMO of 1/ST, North America’s preeminent thoroughbred horseracing, gaming, and entertainment company. As CEO, he negotiated the largest media rights deal in racing history and landmark agreements with NBC, FOX, and FanDuel TV, expanding distribution to over 800 million viewers across 40 territories. He also executed a deal for an original docuseries from the makers of Formula 1: Drive to Survive for Netflix. As CMO, he drove attendance increases of over 30%, social media engagement growth exceeding 80%, and sponsorship revenue growth of more than 100%.",
+            "Previously, Gregg was CEO of 421 Media, which he transformed into an established firm with over 275 million followers before its acquisition by Create Media Group. He also served as COO of Universal McCann (North America), overseeing more than $10 billion in media spend for Fortune 100 clients including Sony, Johnson & Johnson, and BMW. Gregg is a graduate of UCLA Film School and UCLA School of Law."
+          ]
+        },
+        {
           "slug": "neha-kothari-ranavat",
           "name": "Neha Kothari Ranavat",
           "role": "Associate Vice President",
@@ -48,6 +62,35 @@
             "Neha Kothari Ranavat is an Investment Committee Member and Brand Strategy head of Mercurius Media Capital. Additionally, she is the Sr. Director of Brand Strategy of Brand Capital International (BCI) in Silicon Valley of BCCL Worldwide Inc. (BWI), the strategic investment arm of The Times Group. Neha has a demonstrated history of working in the investment management industry, with multiple years of marketing leadership experience and a brand solution strategist. Her dynamic role at BCI aligns cross-functional teams between corporate communications and connects founders with each viable brand solutions facet through multi-media channels.",
             "Prior to joining BCI, Neha has worked in various industries of media, public relations, philanthropy, and advertising global companies throughout her career with a proven track record of crafting and ideating brand stories. She has launched several highly effective integrated marketing brands, as well as taken international companies to their next level of growth in India. She thrives in a fast-paced, dynamic environment where she can ideate and create opportunities for founders, destined for international growth.",
             "Neha has dual master’s degree in Marketing & Communications from Southampton University, UK and Master of Commerce from Sydenham College of Economics, India."
+          ]
+        },
+        {
+          "slug": "devesh-ramchandani",
+          "name": "Devesh Ramchandani",
+          "role": "Principal, Investor Relations",
+          "image": "/media/2025/05/Devesh-Ramchandani.webp",
+          "summary": "Devesh Ramchandani currently leads Investor Relations at Mercurius Media Capital, where he partners with innovative consumer-tech startups to help them scale and succeed in the U.S. market.",
+          "linkedin": "https://www.linkedin.com/in/devesh-r-mba/",
+          "category": "Experts",
+          "bio": [
+            "Devesh Ramchandani currently leads Investor Relations at Mercurius Media Capital, where he partners with innovative consumer-tech startups to help them scale and succeed in the U.S. market.",
+            "Born and raised in India, Devesh moved to the United States at 16. His first jobs- taken while still in high school-were in customer service roles at a consumer goods company and later at a D2C electronics startup in India. These early experiences sparked his appreciation for solving customer pain points and laid the foundation for his approach to business and communication.",
+            "In college, Devesh discovered a deep interest in finance and strategy. While pursuing his degree, he interned at Kotak Mahindra Bank and Prudential Financial, gaining valuable exposure to the financial services industry. These internships paved the way for his next professional chapter.",
+            "At Prudential Financial, Devesh spent seven years honing his project management and business strategy skills. He led cross-functional initiatives and navigated complex challenges, consistently driving measurable outcomes while growing as a leader."
+          ]
+        },
+        {
+          "slug": "kavitha-ramaswamy",
+          "name": "Kavitha Ramaswamy",
+          "role": "Chief of Staff & Principal, Investments",
+          "image": "/media/2025/05/Kavitha-Ramaswamy.webp",
+          "summary": "Kavitha Ramaswamy is a founding team member and Principal, Investments at Mercurius Media Capital (MMC), where she also serves as Chief of Staff to the President. She helped launch MMC’s $130M media-for-equity venture fund, investing in high-growth companies where media drives ma",
+          "linkedin": "https://www.linkedin.com/in/kavitharam/",
+          "category": "Experts",
+          "bio": [
+            "Kavitha Ramaswamy is a founding team member and Principal, Investments at Mercurius Media Capital (MMC), where she also serves as Chief of Staff to the President. She helped launch MMC’s $130M media-for-equity venture fund, investing in high-growth companies where media drives market expansion. In its first year, she spearheaded nine investments and now leads Mercurius Bridge, the fund’s founder- first platform for cross-border scale.",
+            "Her earlier roles include driving Silicon Valley investments for Brand Capital International, the corporate venture arm of the Times of India Group in North America, where she managed a $41M portfolio; managing finance and operations for Tesla’s $400M Energy Products business; building and scaling a $25M healthcare venture in India for family office of Harsh Mariwala (Sharrp Ventures, Marico); and advising global clients at Deloitte.",
+            "Outside of venture capital, Kavitha is creator at heart. Passionate about expanding access to entrepreneurship, she also serves as Chair of CAStartups, a nonprofit supporting finance and accounting professionals on their path to becoming founders. Her ongoing research explores capital models that broaden access to scale"
           ]
         },
         {
@@ -83,21 +126,6 @@
           ]
         },
         {
-          "slug": "devesh-ramchandani",
-          "name": "Devesh Ramchandani",
-          "role": "Principal, Investor Relations",
-          "image": "/media/2025/05/Devesh-Ramchandani.webp",
-          "summary": "Devesh Ramchandani currently leads Investor Relations at Mercurius Media Capital, where he partners with innovative consumer-tech startups to help them scale and succeed in the U.S. market.",
-          "linkedin": "https://www.linkedin.com/in/devesh-r-mba/",
-          "category": "Experts",
-          "bio": [
-            "Devesh Ramchandani currently leads Investor Relations at Mercurius Media Capital, where he partners with innovative consumer-tech startups to help them scale and succeed in the U.S. market.",
-            "Born and raised in India, Devesh moved to the United States at 16. His first jobs- taken while still in high school-were in customer service roles at a consumer goods company and later at a D2C electronics startup in India. These early experiences sparked his appreciation for solving customer pain points and laid the foundation for his approach to business and communication.",
-            "In college, Devesh discovered a deep interest in finance and strategy. While pursuing his degree, he interned at Kotak Mahindra Bank and Prudential Financial, gaining valuable exposure to the financial services industry. These internships paved the way for his next professional chapter.",
-            "At Prudential Financial, Devesh spent seven years honing his project management and business strategy skills. He led cross-functional initiatives and navigated complex challenges, consistently driving measurable outcomes while growing as a leader."
-          ]
-        },
-        {
           "slug": "salome-bodaji",
           "name": "Salome Bodaji",
           "role": "Senior Legal Counsel",
@@ -109,20 +137,6 @@
             "Salome Bodaji is a US licensed attorney specializing in venture capital, private equity, and corporate development, currently serving as the Senior Legal Counsel at Mercurius. With a background that includes roles at law firms JurisCorp and ANM Global, Salome has developed a sharp understanding of the ins and outs of investment transactions, regulatory compliance, and risk management.",
             "At Mercurius, Salome is responsible for managing all legal dimensions of fund operations, overseeing everything from deal structuring, investment transactions and due diligence to compliance and risk mitigation. She works closely with investment and finance teams, ensuring that each transaction is efficiently executed and thoughtfully aligned with the fund’s strategic vision.",
             "She values collaboration and is committed to supporting Mercurius’s goals while protecting its interests. Her insight and level-headed approach have been key in building a proactive legal function that supports the company’s growth in a fast-paced industry."
-          ]
-        },
-        {
-          "slug": "kavitha-ramaswamy",
-          "name": "Kavitha Ramaswamy",
-          "role": "Chief of Staff & Principal, Investments",
-          "image": "/media/2025/05/Kavitha-Ramaswamy.webp",
-          "summary": "Kavitha Ramaswamy is a founding team member and Principal, Investments at Mercurius Media Capital (MMC), where she also serves as Chief of Staff to the President. She helped launch MMC’s $130M media-for-equity venture fund, investing in high-growth companies where media drives ma",
-          "linkedin": "https://www.linkedin.com/in/kavitharam/",
-          "category": "Experts",
-          "bio": [
-            "Kavitha Ramaswamy is a founding team member and Principal, Investments at Mercurius Media Capital (MMC), where she also serves as Chief of Staff to the President. She helped launch MMC’s $130M media-for-equity venture fund, investing in high-growth companies where media drives market expansion. In its first year, she spearheaded nine investments and now leads Mercurius Bridge, the fund’s founder- first platform for cross-border scale.",
-            "Her earlier roles include driving Silicon Valley investments for Brand Capital International, the corporate venture arm of the Times of India Group in North America, where she managed a $41M portfolio; managing finance and operations for Tesla’s $400M Energy Products business; building and scaling a $25M healthcare venture in India for family office of Harsh Mariwala (Sharrp Ventures, Marico); and advising global clients at Deloitte.",
-            "Outside of venture capital, Kavitha is creator at heart. Passionate about expanding access to entrepreneurship, she also serves as Chair of CAStartups, a nonprofit supporting finance and accounting professionals on their path to becoming founders. Her ongoing research explores capital models that broaden access to scale"
           ]
         },
         {
@@ -151,20 +165,6 @@
             "Lohit began his post-MBA career in venture capital through a Times Bridge internship in San Francisco, where he developed a passion for exploring startup ecosystems and identifying synergies between promising startups and investment strategies. He has also worked with the leadership team of an early-stage social venture in the technology and innovation space in India and in the commercial vehicles division at Tata Motors, a Fortune 500 company.",
             "Lohit holds a degree in Production Engineering from India and an MBA from Olin Business School, Washington University in St. Louis, with a specialization in Strategy and Finance. During his time at Olin, he served as president of the Healthcare and Life Sciences Club.",
             "In addition to his professional work, Lohit has been involved in pro-bono initiatives, including a role with Unleashing Potential, a non-profit organization in St. Louis focused on closing the opportunity gap for children and youth through early childhood education, youth development, and enrichment camps."
-          ]
-        },
-        {
-          "slug": "gregg-colvin-strategic-partner",
-          "name": "Gregg Colvin",
-          "role": "Strategic Partner",
-          "image": "/media/2026/01/Gregg-Colvin.webp",
-          "summary": "Gregg Colvin is a senior media executive, entrepreneur, and board member recognized for revitalizing, transforming, and accelerating businesses. He has held leadership roles at Fox and Universal McCann and has led emerging brands that challenge existing ecosystems, operating at t",
-          "linkedin": "",
-          "category": "Experts",
-          "bio": [
-            "Gregg Colvin is a senior media executive, entrepreneur, and board member recognized for revitalizing, transforming, and accelerating businesses. He has held leadership roles at Fox and Universal McCann and has led emerging brands that challenge existing ecosystems, operating at the intersection of media, sports, and technology.",
-            "Most recently, Gregg served as CEO of 1/ST Content and CMO of 1/ST, North America’s preeminent thoroughbred horseracing, gaming, and entertainment company. As CEO, he negotiated the largest media rights deal in racing history and landmark agreements with NBC, FOX, and FanDuel TV, expanding distribution to over 800 million viewers across 40 territories. He also executed a deal for an original docuseries from the makers of Formula 1: Drive to Survive for Netflix. As CMO, he drove attendance increases of over 30%, social media engagement growth exceeding 80%, and sponsorship revenue growth of more than 100%.",
-            "Previously, Gregg was CEO of 421 Media, which he transformed into an established firm with over 275 million followers before its acquisition by Create Media Group. He also served as COO of Universal McCann (North America), overseeing more than $10 billion in media spend for Fortune 100 clients including Sony, Johnson & Johnson, and BMW. Gregg is a graduate of UCLA Film School and UCLA School of Law."
           ]
         },
         {

@@ -41,7 +41,7 @@ const work = [
 
 const featuredSlugs = ["airtasker", "captain-experiences", "realpha-tech-corp"];
 
-const compactLogos = new Set(["puroast-coffee", "storybook", "dermasensor-inc", "edly", "sell2rent", "instaservice"]);
+const compactLogos = new Set(["puroast-coffee", "storybook", "dermasensor-inc", "edly", "sell2rent", "instaservice", "groomie"]);
 
 const announcements = [
   {
