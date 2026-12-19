@@ -1,12 +1,13 @@
 import type { Metadata } from "next";
-import { redirect } from "next/navigation";
+import { StaticRedirect } from "@/components/StaticRedirect";
 import { absoluteUrl } from "@/lib/seo";
 
 export const metadata: Metadata = {
+  title: "The Model",
   robots: { index: false, follow: true },
   alternates: { canonical: absoluteUrl("/model/") },
 };
 
 export default function AboutPage() {
-  redirect("/model");
+  return <StaticRedirect href="/model/" label="The Model" />;
 }

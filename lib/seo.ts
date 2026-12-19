@@ -62,15 +62,20 @@ export function pageMeta({
   path: string;
 }): Metadata {
   return {
-    title,
+    ...(title ? { title } : {}),
     description,
     alternates: { canonical: absoluteUrl(path) },
     openGraph: {
+      ...(title ? { title } : {}),
       description,
       url: absoluteUrl(path),
       images: [{ url: absoluteUrl("/opengraph-image.png"), width: 1200, height: 630, alt: "Mercurius Media Capital" }],
     },
-    twitter: { description, images: [absoluteUrl("/opengraph-image.png")] },
+    twitter: {
+      ...(title ? { title } : {}),
+      description,
+      images: [absoluteUrl("/opengraph-image.png")],
+    },
   };
 }
 

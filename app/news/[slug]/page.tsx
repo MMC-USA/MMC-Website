@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
-import { notFound, redirect } from "next/navigation";
+import { notFound } from "next/navigation";
 import { news, newsBySlug } from "@/lib/content";
+import { StaticRedirect } from "@/components/StaticRedirect";
 
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
   const { slug } = await params;
@@ -20,5 +21,5 @@ export default async function NewsArticlePage({ params }: { params: Promise<{ sl
   const { slug } = await params;
   const item = newsBySlug(slug);
   if (!item?.href) notFound();
-  redirect(item.href);
+  return <StaticRedirect href={item.href} label={item.title} />;
 }
