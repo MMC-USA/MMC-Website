@@ -45,16 +45,16 @@ MMC is extending the model beyond media with services for equity, so portfolio c
 
 ## Pages
 
-- [Home](https://mmc-usa.github.io/MMC-Website/): Overview, current figures, and how the model works.
-- [The Model](https://mmc-usa.github.io/MMC-Website/model/): Media capital explained, cash round versus media round, investment criteria, and FAQ.
-- [Portfolio](https://mmc-usa.github.io/MMC-Website/portfolio/): 27 companies MMC has backed.
-- [Team](https://mmc-usa.github.io/MMC-Website/team/): Founders and the MMC team.
-- [Limited partners](https://mmc-usa.github.io/MMC-Website/partners/): Media partners that contribute inventory.
-- [Mercurius Bridge](https://mmc-usa.github.io/MMC-Website/bridge/): U.S. entry for global companies.
-- [Insights](https://mmc-usa.github.io/MMC-Website/news/): Press releases and coverage, each linking to the original source.
-- [Careers](https://mmc-usa.github.io/MMC-Website/careers/): Open roles.
-- [Contact](https://mmc-usa.github.io/MMC-Website/contact/): Email info@mmc.us.
-- [Disclaimer](https://mmc-usa.github.io/MMC-Website/disclaimer/): Disclosures. Past performance is not indicative of future results.
+- [Home](https://mmc.us/): Overview, current figures, and how the model works.
+- [The Model](https://mmc.us/model/): Media capital explained, cash round versus media round, investment criteria, and FAQ.
+- [Portfolio](https://mmc.us/portfolio/): 27 companies MMC has backed.
+- [Team](https://mmc.us/team/): Founders and the MMC team.
+- [Limited partners](https://mmc.us/partners/): Media partners that contribute inventory.
+- [Mercurius Bridge](https://mmc.us/bridge/): U.S. entry for global companies.
+- [Insights](https://mmc.us/news/): Press releases and coverage, each linking to the original source.
+- [Careers](https://mmc.us/careers/): Open roles.
+- [Contact](https://mmc.us/contact/): Email info@mmc.us.
+- [Disclaimer](https://mmc.us/disclaimer/): Disclosures. Past performance is not indicative of future results.
 
 ## Answers
 
