@@ -10,7 +10,7 @@ if (!fs.existsSync(out)) {
 
 const portfolio = JSON.parse(fs.readFileSync(path.join(root, "content/portfolio.json"), "utf8"));
 const team = JSON.parse(fs.readFileSync(path.join(root, "content/team.json"), "utf8"));
-const oldNews = JSON.parse(fs.readFileSync(path.join(root, "_source/news.json"), "utf8"));
+const oldNewsSlugs = JSON.parse(fs.readFileSync(path.join(root, "scripts/legacy-news-slugs.json"), "utf8"));
 
 const people = [
   ...(team.founders ?? []),
@@ -59,8 +59,8 @@ for (const person of people) {
 }
 add("/our-team/kiran-shah/", "/team/kiran-shah-3/");
 
-for (const item of oldNews) {
-  if (item.slug) add(`/news-insights/${item.slug}/`, "/news/");
+for (const slug of oldNewsSlugs) {
+  add(`/news-insights/${slug}/`, "/news/");
 }
 
 function page(to) {
